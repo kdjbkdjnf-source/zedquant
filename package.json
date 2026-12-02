@@ -1,0 +1,15 @@
+{
+  "name": "gata",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Gate.io trading system with hard risk controls, backtesting, paper and live modes",
+  "engines": { "node": ">=20.6" },
+  "scripts": {
+    "doctor": "node scripts/doctor.mjs",
+    "fetch": "node scripts/fetch-data.mjs",
+    "backtest": "node scripts/backtest.mjs",
+    "paper": "node scripts/run.mjs --mode paper",
+    "live": "node scripts/run.mjs --mode live"
+  }
+}

@@ -1,0 +1,21 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Runtime data
+data/*.json
+logs/
+reports/
+state/
+*.log
+
+# Internal decision logs (not for public repo)
+docs/internal/
+
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
